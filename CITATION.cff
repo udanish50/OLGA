@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: OLGA
+message: "Please cite the associated AMLDS 2025 paper."
+type: software
+authors:
+  - family-names: Aziz
+    given-names: Memoona
+  - family-names: Danish
+    given-names: Muhammad Umair
+version: 0.1.0
+preferred-citation:
+  type: conference-paper
+  title: "Finite-Difference Approximation for Explaining Neural Network Predictions in Financial Credit Evaluation"
+  doi: 10.1109/AMLDS63918.2025.11159472
+  year: 2025
